@@ -1,5 +1,7 @@
 # SAM Auto-Labeler for YOLOv8
 
+![SAM Auto-Labeler UI](image.png)
+
 A local web application that utilizes Segment Anything Models (SAM 2 & SAM 3) to dramatically accelerate image annotation for YOLOv8 segmentation and detection tasks.
 
 ## Features
