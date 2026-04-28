@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# MacOS / Window 
+.DS_Store
+Thumbs.db
+
+# Project specifics
+*.pt
+yolo_dataset/
+yolo_dataset.zip
+images/

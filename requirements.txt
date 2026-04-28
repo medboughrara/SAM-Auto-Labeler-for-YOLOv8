@@ -1,0 +1,28 @@
+# SAM2 Auto-Labeler — Python Requirements
+# Install with:  pip install -r requirements.txt
+#
+# GPU (CUDA) strongly recommended for SAM2 speed.
+# CPU-only is supported but will be slow (~10-30s per segmentation).
+#
+# Python 3.10+ required.
+
+# ── Core deep learning ──────────────────────────────────────────────────────
+# ultralytics brings SAM2, PyTorch detection, and numpy/opencv as sub-deps
+ultralytics>=8.3.0
+
+# ── Web server ──────────────────────────────────────────────────────────────
+flask>=3.0.0
+
+# ── Image processing ────────────────────────────────────────────────────────
+opencv-python>=4.9.0
+pillow>=10.0.0
+numpy>=1.24.0
+
+# ── Dataset export ──────────────────────────────────────────────────────────
+pyyaml>=6.0
+
+# ── Notes ───────────────────────────────────────────────────────────────────
+# PyTorch is installed automatically by ultralytics.
+# For GPU support, install PyTorch manually FIRST before this file:
+#   https://pytorch.org/get-started/locally/
+#   e.g.  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
